@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8ee8ff"/><stop offset=".5" stop-color="#5d55ff"/><stop offset="1" stop-color="#e55cff"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="#060713"/>
+  <circle cx="560" cy="180" r="150" fill="#d7f8ff" opacity=".9"/>
+  <circle cx="500" cy="150" r="148" fill="#060713"/>
+  <path d="M120 650c160-210 430-210 560 0" fill="none" stroke="url(#g)" stroke-width="8"/>
+  <path d="M300 750h200l54 130H246z" fill="#111a34" stroke="#fff" stroke-opacity=".16"/>
+  <circle cx="400" cy="540" r="86" fill="#162044" stroke="#9deeff" stroke-opacity=".4"/>
+  <path d="M360 530h80v190h-80z" fill="#0a0f23"/>
+  <path d="M170 130h80v80h-80zM110 250h120v140H110zM560 420h130v150H560z" fill="#ffffff" opacity=".06" stroke="#96ebff" stroke-opacity=".18"/>
+  <text x="58" y="895" fill="#fff" font-family="Arial" font-size="50" font-weight="700">MOONLINE COURIER</text>
+  <text x="62" y="942" fill="#9deeff" font-family="Arial" font-size="22" letter-spacing="5">VERTICAL COMIC DRAMA</text>
+</svg>

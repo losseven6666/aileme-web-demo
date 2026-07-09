@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#50ffc7"/><stop offset=".45" stop-color="#39d7ff"/><stop offset="1" stop-color="#2857ff"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="#041012"/>
+  <path d="M0 270c200-80 410 70 800-40v770H0z" fill="#061b24"/>
+  <circle cx="400" cy="455" r="210" fill="none" stroke="url(#g)" stroke-width="3" opacity=".75"/>
+  <circle cx="400" cy="455" r="115" fill="#06131a" stroke="#50ffc7" stroke-opacity=".8"/>
+  <path d="M400 630c-72-110-85-220 0-350 86 130 74 240 0 350Z" fill="url(#g)" opacity=".86"/>
+  <g stroke="#50ffc7" opacity=".35"><path d="M400 280v350"/><path d="M240 455h320"/><path d="M280 330l240 250"/><path d="M520 330 280 580"/></g>
+  <text x="78" y="895" fill="#fff" font-family="Arial" font-size="58" font-weight="700">SIGNAL BLOOM</text>
+  <text x="82" y="940" fill="#50ffc7" font-family="Arial" font-size="22" letter-spacing="6">AI BRAND FILM</text>
+</svg>

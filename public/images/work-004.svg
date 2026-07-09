@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#ffd36a"/><stop offset=".48" stop-color="#ff4f88"/><stop offset="1" stop-color="#7b4dff"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="#08060f"/>
+  <path d="M0 0h800v1000H0z" fill="url(#g)" opacity=".12"/>
+  <path d="M110 160h580v600H110z" fill="#0b0815" stroke="#fff" stroke-opacity=".14"/>
+  <path d="M160 740 310 210h180l150 530z" fill="url(#g)" opacity=".28"/>
+  <circle cx="400" cy="410" r="110" fill="#05040b" stroke="#ffd36a" stroke-opacity=".8" stroke-width="4"/>
+  <path d="M280 575c84-60 155-60 240 0" stroke="#fff" stroke-opacity=".55" stroke-width="8" fill="none"/>
+  <g fill="#fff" opacity=".18"><circle cx="180" cy="205" r="10"/><circle cx="620" cy="205" r="10"/><circle cx="180" cy="705" r="10"/><circle cx="620" cy="705" r="10"/></g>
+  <text x="68" y="895" fill="#fff" font-family="Arial" font-size="54" font-weight="700">THE LAST CHORUS</text>
+  <text x="72" y="940" fill="#ffd36a" font-family="Arial" font-size="22" letter-spacing="6">AI MUSIC VIDEO</text>
+</svg>

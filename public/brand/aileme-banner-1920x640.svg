@@ -1,0 +1,24 @@
+<svg width="1920" height="640" viewBox="0 0 1920 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI了么品牌宣发横幅">
+  <defs>
+    <radialGradient id="spotA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1440 88) rotate(126) scale(680 820)">
+      <stop stop-color="#FF6A3D" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#050509" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spotB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1160 560) rotate(-162) scale(760 500)">
+      <stop stop-color="#42E8E0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#050509" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="640" fill="#050509"/>
+  <rect width="1920" height="640" fill="url(#spotA)"/>
+  <rect width="1920" height="640" fill="url(#spotB)"/>
+  <path d="M0 492H1920" stroke="#FFF1C7" stroke-opacity="0.1"/>
+  <path d="M0 144H1920" stroke="#42E8E0" stroke-opacity="0.08"/>
+  <text x="120" y="208" fill="#42E8E0" font-family="Space Grotesk, Inter, sans-serif" font-size="22" font-weight="800" letter-spacing="8">AI FILM CREATOR COMMUNITY</text>
+  <text x="116" y="382" fill="#FFF1C7" font-family="Noto Serif SC, Noto Sans SC, Microsoft YaHei, serif" font-size="76" font-weight="800" letter-spacing="0">让下一代 AI 影视创作者被看见</text>
+  <text x="120" y="452" fill="#94A3B8" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="500">作品展映 / 创作者档案 / 挑战赛 / 项目孵化</text>
+  <image href="./aileme-logo-horizontal.svg" x="1160" y="178" width="560" height="160"/>
+  <rect x="1210" y="402" width="420" height="96" rx="48" fill="#FFF1C7"/>
+  <text x="1300" y="462" fill="#050509" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="900">发布作品</text>
+  <circle cx="1562" cy="450" r="14" fill="#FF6A3D"/>
+</svg>

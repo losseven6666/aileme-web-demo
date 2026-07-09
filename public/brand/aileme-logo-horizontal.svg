@@ -1,0 +1,39 @@
+<svg width="980" height="280" viewBox="0 0 980 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI了么 AI Film Creator Community">
+  <defs>
+    <linearGradient id="signal" x1="76" y1="204" x2="220" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42E8E0"/>
+      <stop offset="0.36" stop-color="#FFF1C7"/>
+      <stop offset="0.72" stop-color="#FF6A3D"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="292" y1="54" x2="806" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8DE"/>
+      <stop offset="0.72" stop-color="#FFF1C7"/>
+      <stop offset="1" stop-color="#D8CFBC"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="600" y1="198" x2="810" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1C7"/>
+      <stop offset="0.46" stop-color="#FF6A3D"/>
+      <stop offset="1" stop-color="#42E8E0"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="980" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 1 0 0 .78 0 0 1 0 .42 0 0 0 .24 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="980" height="280" rx="44" fill="#050509"/>
+  <g filter="url(#glow)">
+    <rect x="64" y="48" width="160" height="160" rx="42" stroke="url(#signal)" stroke-width="8" opacity="0.66"/>
+    <path d="M104 180L144 84L184 180H162L153 159H135L126 180H104ZM142 139H146L144 134L142 139Z" fill="url(#cream)"/>
+    <path d="M136 155L178 131V164L136 188V155Z" fill="url(#signal)"/>
+    <text x="274" y="162" fill="url(#cream)" font-family="Space Grotesk, Inter, Arial Black, sans-serif" font-size="128" font-weight="900" letter-spacing="-10">AI</text>
+    <path d="M470 70H552" stroke="url(#cream)" stroke-width="9" stroke-linecap="round"/>
+    <text x="570" y="162" fill="url(#warm)" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="104" font-weight="900" letter-spacing="-8">了么</text>
+    <rect x="818" y="134" width="62" height="24" rx="12" fill="#42E8E0"/>
+    <text x="278" y="220" fill="#94A3B8" opacity="0.66" font-family="Space Grotesk, Inter, sans-serif" font-size="24" font-weight="800" letter-spacing="6">AI FILM CREATOR COMMUNITY</text>
+  </g>
+</svg>

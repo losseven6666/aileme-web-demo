@@ -1,0 +1,20 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI了么社媒分享卡">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050509"/>
+      <stop offset="0.52" stop-color="#0A0D14"/>
+      <stop offset="1" stop-color="#1A0B08"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 164) rotate(118) scale(520 600)">
+      <stop stop-color="#FF6A3D" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#050509" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#light)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="40" stroke="#FFF1C7" stroke-opacity="0.16"/>
+  <image href="./aileme-logo-horizontal.svg" x="82" y="90" width="430" height="123"/>
+  <text x="94" y="334" fill="#FFF1C7" font-family="Noto Serif SC, Noto Sans SC, Microsoft YaHei, serif" font-size="58" font-weight="800">AI影视创作者社区与项目孵化平台</text>
+  <text x="98" y="414" fill="#94A3B8" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="27" font-weight="500">展示作品、沉淀创作者、连接影视资源与商业项目。</text>
+  <text x="98" y="504" fill="#42E8E0" font-family="Space Grotesk, Inter, sans-serif" font-size="22" font-weight="800" letter-spacing="7">WORKS / CREATORS / CHALLENGE / CO-OP</text>
+</svg>

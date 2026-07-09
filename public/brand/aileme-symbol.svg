@@ -1,0 +1,31 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI了么品牌符号">
+  <defs>
+    <linearGradient id="aileme-signal" x1="116" y1="388" x2="406" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42E8E0"/>
+      <stop offset="0.36" stop-color="#FFF1C7"/>
+      <stop offset="0.68" stop-color="#FF6A3D"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="aileme-cream" x1="144" y1="104" x2="356" y2="398" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8DE"/>
+      <stop offset="1" stop-color="#D8CFBC"/>
+    </linearGradient>
+    <filter id="aileme-glow" x="56" y="50" width="400" height="414" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.96 0 1 0 0 0.66 0 0 1 0 0.36 0 0 0 0.28 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#050509"/>
+  <path d="M83 366V146C83 111.206 111.206 83 146 83H366C400.794 83 429 111.206 429 146V366C429 400.794 400.794 429 366 429H146C111.206 429 83 400.794 83 366Z" stroke="url(#aileme-signal)" stroke-width="12" opacity="0.46"/>
+  <g filter="url(#aileme-glow)">
+    <path d="M158 360L256 124L354 360H302L281 309H231L210 360H158ZM248 264H264L256 244L248 264Z" fill="url(#aileme-cream)"/>
+    <path d="M238 300L338 242V323L238 381V300Z" fill="#050509" opacity="0.92"/>
+    <path d="M251 304L326 261V313L251 356V304Z" fill="url(#aileme-signal)"/>
+    <path d="M352 176C377.405 176 398 155.405 398 130C398 155.405 418.595 176 444 176C418.595 176 398 196.595 398 222C398 196.595 377.405 176 352 176Z" fill="#42E8E0"/>
+    <circle cx="392" cy="330" r="24" fill="#FF6A3D"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+:root {
+  --aileme-black: #050509;
+  --aileme-ink: #0A0D14;
+  --aileme-panel: #11131B;
+  --aileme-cream: #FFF1C7;
+  --aileme-coral: #FF6A3D;
+  --aileme-cyan: #42E8E0;
+  --aileme-violet: #8B5CF6;
+  --aileme-slate: #94A3B8;
+  --aileme-white: #F8FAFC;
+  --aileme-font-cn: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --aileme-font-en: "Space Grotesk", Inter, Arial, sans-serif;
+  --aileme-font-editorial: "Noto Serif SC", "Songti SC", serif;
+}

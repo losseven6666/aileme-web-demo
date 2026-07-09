@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#20e7ff"/><stop offset=".48" stop-color="#7138ff"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+    <radialGradient id="r" cx=".5" cy=".25" r=".65"><stop stop-color="#ffffff" stop-opacity=".45"/><stop offset=".5" stop-color="#7d42ff" stop-opacity=".18"/><stop offset="1" stop-color="#02040c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#050713"/>
+  <rect width="800" height="1000" fill="url(#r)"/>
+  <path d="M110 820 396 120 690 820Z" fill="none" stroke="url(#g)" stroke-width="4" opacity=".75"/>
+  <path d="M190 720h420v120H190z" fill="#02040c" stroke="#65f1ff" stroke-opacity=".35"/>
+  <path d="M265 710V500l136-92 136 92v210" fill="#10152b" stroke="#ffffff" stroke-opacity=".2"/>
+  <circle cx="402" cy="380" r="112" fill="none" stroke="#ff4fa3" stroke-width="5" opacity=".7"/>
+  <path d="M0 860h800v140H0z" fill="#03050e"/>
+  <g opacity=".35" stroke="#fff"><path d="M80 160h640"/><path d="M150 210h500"/><path d="M210 260h380"/></g>
+  <text x="70" y="900" fill="#fff" font-family="Arial" font-size="56" font-weight="700">NEON DYNASTY</text>
+  <text x="72" y="945" fill="#5ff0ff" font-family="Arial" font-size="22" letter-spacing="6">AI SHORT SERIES</text>
+</svg>

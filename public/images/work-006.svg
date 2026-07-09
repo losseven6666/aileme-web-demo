@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#4fffd6"/><stop offset=".5" stop-color="#48d6ff"/><stop offset="1" stop-color="#6257ff"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="#050913"/>
+  <path d="M90 180h620v620H90z" fill="#071321" stroke="#fff" stroke-opacity=".12"/>
+  <g fill="none" stroke="url(#g)" stroke-width="4" opacity=".88">
+    <rect x="150" y="240" width="180" height="120" rx="8"/>
+    <rect x="470" y="240" width="180" height="120" rx="8"/>
+    <rect x="150" y="560" width="180" height="120" rx="8"/>
+    <rect x="470" y="560" width="180" height="120" rx="8"/>
+    <path d="M330 300h140M560 360v200M470 620H330M240 560V360"/>
+  </g>
+  <circle cx="400" cy="460" r="95" fill="#071321" stroke="#48d6ff" stroke-opacity=".5"/>
+  <text x="336" y="478" fill="#fff" font-family="Arial" font-size="44" font-weight="700">48H</text>
+  <text x="80" y="895" fill="#fff" font-family="Arial" font-size="56" font-weight="700">TRAILER LAB</text>
+  <text x="84" y="940" fill="#4fffd6" font-family="Arial" font-size="22" letter-spacing="6">WORKFLOW CASE</text>
+</svg>
