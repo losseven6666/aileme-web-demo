@@ -29,3 +29,8 @@ Install Command: npm install
 - Tailwind CSS
 - React Router
 - Framer Motion
+
+## 项目文档
+
+- [AIU 下一阶段产品与研发计划](docs/aiu-next-stage-roadmap.md)
+- [AIU 品牌视觉系统](docs/aileme-brand-system-v1.md)
