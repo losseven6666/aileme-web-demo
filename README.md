@@ -33,4 +33,5 @@ Install Command: npm install
 ## 项目文档
 
 - [AIU 下一阶段产品与研发计划](docs/aiu-next-stage-roadmap.md)
+- [AIU 移动端页面结构与跨端统一信息架构](docs/aiu-mobile-and-cross-platform-ia.md)
 - [AIU 品牌视觉系统](docs/aileme-brand-system-v1.md)
