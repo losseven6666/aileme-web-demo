@@ -12,7 +12,7 @@ export function AilemeWordmark({ className = "" }: AilemeWordmarkProps) {
   const glowId = `softCreamGlow-${id}`;
 
   return (
-    <svg className={className} viewBox="0 0 760 214" role="img" aria-label="AI了么">
+    <svg className={className} viewBox="0 0 760 214" role="img" aria-label="AIU">
       <defs>
         <linearGradient id={creamId} x1="0" x2="0" y1="16" y2="142">
           <stop stopColor="#FFF9DF" />
@@ -44,19 +44,11 @@ export function AilemeWordmark({ className = "" }: AilemeWordmarkProps) {
           AI
         </text>
         <path d="M178 56H265" stroke={`url(#${creamId})`} strokeWidth="9" strokeLinecap="round" opacity="0.92" />
-        <text
-          x="282"
-          y="137"
-          fill={`url(#${warmId})`}
-          fontFamily='"Noto Sans SC", "Microsoft YaHei", "PingFang SC", ui-sans-serif, system-ui, sans-serif'
-          fontSize="116"
-          fontWeight="900"
-          letterSpacing="-10"
-        >
-          了么
+        <text x="282" y="137" fill={`url(#${warmId})`} fontFamily="Space Grotesk, Inter, Arial Black, sans-serif" fontSize="128" fontWeight="900" letterSpacing="-12">
+          U
         </text>
-        <path d="M589 139L641 143L623 157L570 153Z" fill="#D9D0B9" opacity="0.62" />
-        <rect x="618" y="125" width="76" height="28" rx="14" fill={`url(#${cyanId})`} />
+        <path d="M392 139L500 143L474 159L366 154Z" fill="#D9D0B9" opacity="0.62" />
+        <rect x="466" y="125" width="86" height="28" rx="14" fill={`url(#${cyanId})`} />
       </g>
 
       <text x="4" y="191" fill="rgba(148, 163, 184, 0.48)" fontFamily="Space Grotesk, Inter, ui-sans-serif, system-ui, sans-serif" fontSize="24" fontWeight="800" letterSpacing="7">

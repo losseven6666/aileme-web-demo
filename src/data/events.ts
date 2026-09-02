@@ -1,5 +1,5 @@
 export const challengeEvent = {
-  title: "AI了么首届 AI影视创作者挑战赛",
+  title: "AIU首届 AI影视创作者挑战赛",
   theme: "用 AI 做一支 60 秒短剧预告片",
   intro:
     "面向 AI影视、AI漫剧、AI广告与角色视觉创作者开放征集。我们希望找到拥有清晰叙事能力、稳定工作流和商业想象力的新一代创作者。",

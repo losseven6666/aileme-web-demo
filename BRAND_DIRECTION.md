@@ -1,8 +1,8 @@
-# AI了么品牌视觉方向
+# AIU品牌视觉方向
 
 ## 定位
 
-AI了么不是普通 AI 工具站，而是 AI 影视创作者的线上电影节、作品集社区和项目合作入口。
+AIU不是普通 AI 工具站，而是 AI 影视创作者的线上电影节、作品集社区和项目合作入口。
 
 ## 关键词
 
@@ -10,7 +10,7 @@ Cinematic / AI Native / Creator Community / Film Festival / Neon Gradient / Prem
 
 ## Logo
 
-主标识使用「AI了么」文字。图形标融合：
+主标识使用「AIU」文字。图形标融合：
 
 - 对话气泡：社区与连接
 - 播放按钮：影视内容

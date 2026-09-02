@@ -21,7 +21,7 @@ export function BrandPage() {
       <section className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.42em] text-cyan">Brand System V1.0</p>
-          <h1 className="mt-5 font-serif text-5xl font-black leading-tight text-cream md:text-7xl">AI了么品牌视觉系统</h1>
+          <h1 className="mt-5 font-serif text-5xl font-black leading-tight text-cream md:text-7xl">AIU品牌视觉系统</h1>
           <p className="mt-6 max-w-xl text-base leading-8 text-white/62">
             Creator Signal：让下一代 AI 影视创作者被看见。用于官网、路演、首发活动、创作者招募和项目合作提案。
           </p>
@@ -30,7 +30,7 @@ export function BrandPage() {
           </a>
         </div>
         <div className="rounded-[28px] border border-white/10 bg-white/[0.035] p-6 shadow-2xl shadow-black/40">
-          <img className="w-full rounded-2xl border border-white/8" src="/brand/aileme-social-card-1200x630.svg" alt="AI了么社媒分享卡" />
+          <img className="w-full rounded-2xl border border-white/8" src="/brand/aileme-social-card-1200x630.svg" alt="AIU社媒分享卡" />
         </div>
       </section>
 
@@ -67,7 +67,7 @@ export function BrandPage() {
 
       <section className="mt-20 rounded-[28px] border border-white/10 bg-white/[0.035] p-6 md:p-10">
         <p className="text-xs font-bold uppercase tracking-[0.42em] text-cyan">Banner</p>
-        <img className="mt-6 w-full rounded-2xl border border-white/8" src="/brand/aileme-banner-1920x640.svg" alt="AI了么品牌宣发横幅" />
+        <img className="mt-6 w-full rounded-2xl border border-white/8" src="/brand/aileme-banner-1920x640.svg" alt="AIU品牌宣发横幅" />
       </section>
     </main>
   );

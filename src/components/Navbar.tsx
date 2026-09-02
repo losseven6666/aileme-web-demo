@@ -1,57 +1,55 @@
-import { Menu, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { BrandLogo } from "./BrandLogo";
-import { Button } from "./Button";
 
 const navItems = [
-  { label: "Works", to: "/works" },
-  { label: "Creators", to: "/creators" },
-  { label: "Challenge", to: "/challenge" },
-  { label: "Library", to: "/membership" },
-  { label: "Studio", to: "/studio" }
+  { label: "作品", en: "Works", to: "/works" },
+  { label: "创作者", en: "Creators", to: "/creators" },
+  { label: "挑战赛", en: "Challenge", to: "/challenge" },
+  { label: "资料库", en: "Library", to: "/membership" },
+  { label: "影像工坊", en: "Studio", to: "/studio" }
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-
-  const navClass = ({ isActive }: { isActive: boolean }) =>
-    `nav-link-cinema rounded-full px-4 py-2 text-xs uppercase transition ${
-      isActive ? "is-active bg-white text-ink" : "text-white/62 hover:bg-white/8 hover:text-white"
-    }`;
+  const navClass = ({ isActive }: { isActive: boolean }) => `brand-nav-link ${isActive ? "is-active" : ""}`;
 
   return (
-    <header className="site-header sticky top-0 z-50 border-b border-white/8 bg-[#050510]/78 backdrop-blur-xl">
-      <div className="page-shell flex h-[72px] items-center justify-between">
+    <header className="brand-header">
+      <div className="brand-header-inner">
         <BrandLogo />
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="brand-nav" aria-label="主导航">
           {navItems.map((item) => (
             <NavLink key={item.to} to={item.to} className={navClass}>
-              {item.label}
+              <span>{item.label}</span>
+              <em>{item.en}</em>
             </NavLink>
           ))}
         </nav>
-        <div className="hidden items-center gap-2 md:flex">
-          <Button to="/login" variant="ghost" className="min-h-10 rounded-full px-5">
-            登录
-          </Button>
-          <Button to="/cooperation" variant="secondary" className="min-h-10 rounded-full px-5">
-            发起合作
-          </Button>
+        <div className="brand-header-actions">
+          <button className="brand-search" aria-label="搜索作品">
+            <Search size={22} />
+          </button>
+          <NavLink to="/login" className="brand-login">
+            登录 / 注册
+          </NavLink>
         </div>
-        <button aria-label="打开导航" className="grid h-10 w-10 place-items-center rounded-full border border-white/12 bg-white/5 md:hidden" onClick={() => setOpen((state) => !state)}>
-          {open ? <X size={20} /> : <Menu size={20} />}
+        <button className="brand-menu" aria-label={open ? "关闭导航" : "打开导航"} onClick={() => setOpen((state) => !state)}>
+          {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
       {open && (
-        <div className="border-t border-white/10 bg-[#050510]/96 px-4 py-4 md:hidden">
-          <div className="flex flex-col gap-2">
-            {[...navItems, { label: "Login", to: "/login" }].map((item) => (
-              <NavLink key={item.to} to={item.to} className={navClass} onClick={() => setOpen(false)}>
-                {item.label}
-              </NavLink>
-            ))}
-          </div>
+        <div className="brand-mobile-panel">
+          {navItems.map((item) => (
+            <NavLink key={item.to} to={item.to} className={navClass} onClick={() => setOpen(false)}>
+              <span>{item.label}</span>
+              <em>{item.en}</em>
+            </NavLink>
+          ))}
+          <NavLink to="/login" className="brand-login" onClick={() => setOpen(false)}>
+            登录 / 注册
+          </NavLink>
         </div>
       )}
     </header>

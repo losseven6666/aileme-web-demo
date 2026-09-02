@@ -1,6 +1,6 @@
-# AI了么 Web Demo
+# AIU Web Demo
 
-AI了么是一个面向 AI影视、AI漫剧、AI短剧、AI广告创作者的内容社区与项目孵化平台 Web Demo。
+AIU是一个面向 AI影视、AI漫剧、AI短剧、AI广告创作者的内容社区与项目孵化平台 Web Demo。
 
 ## 本地运行
 

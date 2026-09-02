@@ -1,9 +1,9 @@
-<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI了么竖版品牌标识">
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AIU竖版品牌标识">
   <rect width="720" height="720" rx="96" fill="#050509"/>
   <image href="./aileme-symbol.svg" x="220" y="68" width="280" height="280"/>
   <text x="91" y="500" fill="#FFF1C7" font-family="Space Grotesk, Inter, Arial Black, sans-serif" font-size="120" font-weight="900" letter-spacing="-8">AI</text>
   <path d="M258 420H330" stroke="#FFF1C7" stroke-width="8" stroke-linecap="round"/>
-  <text x="350" y="500" fill="#FF6A3D" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="100" font-weight="900" letter-spacing="-8">了么</text>
+  <text x="350" y="500" fill="#FF6A3D" font-family="Space Grotesk, Inter, Arial Black, sans-serif" font-size="116" font-weight="900" letter-spacing="-8">U</text>
   <rect x="570" y="470" width="54" height="22" rx="11" fill="#42E8E0"/>
   <text x="110" y="575" fill="#94A3B8" opacity="0.7" font-family="Space Grotesk, Inter, sans-serif" font-size="22" font-weight="800" letter-spacing="6">AI FILM CREATOR COMMUNITY</text>
 </svg>

@@ -44,7 +44,7 @@ export function CreatorDetailPage() {
         </div>
       </section>
       <section className="mt-20">
-        <SectionTitle title="代表作品" description="查看该创作者已经沉淀在 AI了么的代表案例。" />
+        <SectionTitle title="代表作品" description="查看该创作者已经沉淀在 AIU的代表案例。" />
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {creatorWorks.map((work) => (
             <WorkCard key={work.id} work={work} />
